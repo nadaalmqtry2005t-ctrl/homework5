@@ -1,0 +1,28 @@
+h1{
+    color: rgb(149, 28, 28);
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+h2{
+    color: rgb(16, 16, 16);
+    font-size: 30px;
+
+}
+p{
+    color: gray;
+    font-size: 18px;
+    text-transform: capitalize;
+    border: 2px solid rgb(14, 154, 224);
+    background: linear-gradient(rgb(57, 131, 221),rgb(75, 32, 32));
+   
+}
+ul{
+    color: black;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    list-style-type: square;
+    font-style: italic ;
+
+}
